@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%8F%8E%20Direct%20APK-arm64--v8a%20(Recommended)-E8B04B?style=flat-square" alt="Download arm64-v8a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%93%9F%20Direct%20APK-armeabi--v7a%20(32--bit)-334155?style=flat-square" alt="Download armeabi-v7a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%A7%A9%20Direct%20APK-Universal%20(All%20Phones)-334155?style=flat-square" alt="Download Universal APK" />
   </a>
 </p>
@@ -69,9 +69,9 @@
 
 | مدل گوشی شما | نسخهٔ مناسب | چرا این نسخه؟ | دانلود مستقیم |
 | :--- | :--- | :--- | :--- |
-| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-arm64-v8a-release.apk)** |
-| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-armeabi-v7a-release.apk)** |
-| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.4/mma-1.6.4-universal-release.apk)** |
+| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk)** |
+| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk)** |
+| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk)** |
 | ✈️ **دریافت مستقیم از داخل تلگرام** | **فایل آماده در کانال** | دانلود مستقیم خودِ فایل APK از داخل تلگرام بدون نیاز به مرورگر | **[📢 باز کردن @official_mma](https://t.me/official_mma)** |
 
 *(برای مشاهدهٔ آرشیو تمام نسخه‌ها و فایل‌های آپدیت دلتا به بخش **[Releases](https://github.com/official-mma/official-mma.github.io/releases/latest)** سر بزنید.)*
@@ -83,10 +83,10 @@
 *(روی هر دسته بزنید تا فهرست کامل باز شود 👇)*
 
 <details open>
-<summary><b>🛡️ ۰. نسل جدید ضد قطع اینترنت و فیلترینگ شدید — نسخهٔ ۱.۶.۴ (۸ موتور تخصصی)</b></summary>
+<summary><b>🛡️ ۰. موتورهای تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین — نسخهٔ ۱.۶.۵ (۳ موتور آماده)</b></summary>
 <br />
 
-- **سپر XHTTP (`XHTTP Shield`)** برای رفع قفل شدن آپلود کلادفلر پس از ۱۰ پکت با چرخش خودکار `XMUX` و اثرانگشت Chrome 155 · **تونل بومی `MasterDNS` (`libmasterdns.so`)** و **تونل `XDNS`** برای عبور از مسیر رکوردهای DNS داخلی در شرایط قطع اینترنت بین‌الملل · **`AmneziaWG 2.0`** با پکت فریب ۱۲۰۰ بایتی `QUIC v1` · **`Sudoku PQ`** استگانوگرافی پساکوانتومی `X25519MLKEM768` · **احیای `ECH` بدون SNI** و `DNS-over-QUIC` · **`TrustTunnel`** روی `HTTP/2` و `HTTP/3` · **تونل ابری `XDRIVE`** روی بستر Google Drive و S3.
+- **سپر ۹ پکتی XHTTP (`XHTTP Shield`)** برای رفع قفل شدن آپلود پس از ۱۰ پکت با چرخش خودکار `XMUX`، آی‌پی تمیز کلادفلر و تزریق بومی کلید `Zero-SNI ECH` · **`AmneziaWG 2.0`** با پکت فریب ۱۲۰۰ بایتی استاندارد `QUIC v1`، چرخش پورت UDP و ثبت‌نام استتاری خودکار WARP · **`Sudoku & PQ-REALITY`** با اثرانگشت Chrome 155، برش رکورد بزرگ هندشیک کوانتومی و ماسک آنتروپی پایین سودوکو — همراه با **۵۶ سرور از پیش تأییدشدهٔ داخلی (`harsh_seed.json`)** و مسابقهٔ موازی ۶ مسیره در اولین اجرا!
 
 </details>
 
@@ -168,7 +168,7 @@
 
 | Category | Built-in Engines & Capabilities |
 | :--- | :--- |
-| **Anti-Blackout Arsenal (`v1.6.4`)** | `XHTTP Shield` *(XMUX pre-10-pkt rotation)* · Native `MasterDNS` (`libmasterdns.so`) · `XDNS` · `AmneziaWG 2.0` *(QUIC v1 CPS decoy)* · `Sudoku PQ` (`X25519MLKEM768`) · `Zero-SNI ECH Revival` + `DoQ` · `TrustTunnel` (`tt://` / `TOML`) · `XDRIVE Cloud Tunnel` (`Google Drive` / `S3`) |
+| **Heavy-Censorship Arsenal (`v1.6.5`)** | `XHTTP 9-Packet Shield` *(XMUX pre-10-pkt rotation + Zero-SNI ECH)* · `AmneziaWG 2.0` *(1200B RFC 9000 QUIC v1 CPS decoy + camouflaged WARP)* · `Sudoku & PQ-REALITY` *(Chrome 155 + oversized ClientHello slicing)* · **56 bundled HTTP 204-verified offline seed servers** |
 | **Zero-Setup Free Networks** | `Psiphon` · `Tor` (`Snowflake` / `obfs4` / `Meek` / Tor-over-WARP) · `Lantern 10` · `Geph` · `URnetwork` · `AmneziaWG` · `Proton VPN` · `Windscribe` · `FENIX` · `hide.me` *(1-tap zero-email auto account)* · `VPNBook` · `Touch VPN` · `Urban VPN` · `1ClickVPN` · `Opera VPN` · `VeePN` · `Hola` *(datacenter-only)* · `Kumo` |
 | **Cloudflare Edge Stack** | `MASQUE` (`HTTP/3 QUIC` & `HTTP/2 TCP` + TLS fragmentation + Chrome TLS fingerprint) · `WARP` · `WARP-on-WARP` · `WireGuard` · `FLUX` · Built-in clean-IP edge scanner |
 | **Next-Gen Anti-DPI Cores** | `Xray 26` (`VLESS` / `VMess` / `Trojan` / `Shadowsocks` with `Finalmask`, `Sudoku`, TLS record slicing & `ECH`) · `Hysteria 2` · `Outline` · `NPV` · `OpenVPN` · `ByeDPI` · Multi-hop `Chain VPN` |
