@@ -6,10 +6,10 @@
 
 <br />
 
-# 🛡️ MMA VPN
+# 🛡️ ام ام ای وی پی ان (MMA VPN)
 
-**جعبهٔ ابزار یکپارچه، رایگان و بدون تبلیغ گذر از فیلترینگ و تحریم برای اندروید**  
-*77+ Free VPNs, Anti-Blackout Transports, Cloudflare Tunnels & Serverless Cloud Panels in One Ad-Free Android App*
+**اپلیکیشن مستقل، رایگان و ۱۰۰٪ بدون تبلیغ گذر از فیلترینگ و تحریم برای اندروید (`official-mma.github.io`)**  
+*72+ Free VPNs, 56 Verified Offline Seeds, Cloudflare Tunnels & Serverless Cloud Panels in One Ad-Free Android App*
 
 <p align="center">
   <a href="https://t.me/official_mma">
