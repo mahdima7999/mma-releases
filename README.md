@@ -9,7 +9,7 @@
 # 🛡️ ام ام ای وی پی ان (MMA VPN)
 
 **اپلیکیشن مستقل، رایگان و ۱۰۰٪ بدون تبلیغ گذر از فیلترینگ و تحریم برای اندروید (`official-mma.github.io`)**  
-*72+ Free VPNs, 56 Verified Offline Seeds, Cloudflare Tunnels & Serverless Cloud Panels in One Ad-Free Android App*
+*82+ Free VPNs, 56 Verified Offline Seeds, Cloudflare Tunnels & Serverless Cloud Panels in One Ad-Free Android App*
 
 <p align="center">
   <a href="https://t.me/official_mma">
@@ -26,18 +26,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-arm64-v8a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%8F%8E%20Direct%20APK-arm64--v8a%20(Recommended)-E8B04B?style=flat-square" alt="Download arm64-v8a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-armeabi-v7a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%93%9F%20Direct%20APK-armeabi--v7a%20(32--bit)-334155?style=flat-square" alt="Download armeabi-v7a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-universal-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%A7%A9%20Direct%20APK-Universal%20(All%20Phones)-334155?style=flat-square" alt="Download Universal APK" />
   </a>
 </p>
 
-**[🇮🇷 معرفی فارسی](#-چرا-mma-vpn) · [📥 راهنمای دانلود هر گوشی](#-راهنمای-دانلود-برای-هر-مدل-گوشی) · [🧰 فهرست ۷۷ قابلیت](#-ویترین-کامل-۷۷-برنامه-و-ابزار-داخل-اپ) · [❓ سوالات متداول](#-سوالات-متداول) · [🇬🇧 English](#-english-overview)**
+**[🇮🇷 معرفی فارسی](#-چرا-mma-vpn) · [📥 راهنمای دانلود هر گوشی](#-راهنمای-دانلود-برای-هر-مدل-گوشی) · [🧰 فهرست ۸۲ قابلیت](#-ویترین-کامل-۸۲-برنامه-و-ابزار-داخل-اپ) · [❓ سوالات متداول](#-سوالات-متداول) · [🇬🇧 English](#-english-overview)**
 
 </div>
 
@@ -47,7 +47,7 @@
 
 ## ✨ چرا MMA VPN؟
 
-به‌جای نصب ده‌ها فیلترشکن مختلف، سنگین و پر از تبلیغ‌های آزاردهنده که هر روز یکی‌شان از کار می‌افتد، **MMA VPN** بیش از **۷۷ برنامه، شبکهٔ رایگان جهانی، موتور کلودفلر، سپر ضد قطع اینترنت، پنل ابری شخصی و ابزار شبکه** را در یک محیط شیک، سریع و **۱۰۰٪ بدون تبلیغ** جمع کرده است:
+به‌جای نصب ده‌ها فیلترشکن مختلف، سنگین و پر از تبلیغ‌های آزاردهنده که هر روز یکی‌شان از کار می‌افتد، **MMA VPN** بیش از **۸۲ برنامه، شبکهٔ رایگان جهانی، موتور کلودفلر، سپر ضد قطع اینترنت، پنل ابری شخصی و ابزار شبکه** را در یک محیط شیک، سریع و **۱۰۰٪ بدون تبلیغ** جمع کرده است:
 
 | ویژگی کلیدی | چه کمکی به شما می‌کند؟ |
 | :--- | :--- |
@@ -69,21 +69,21 @@
 
 | مدل گوشی شما | نسخهٔ مناسب | چرا این نسخه؟ | دانلود مستقیم |
 | :--- | :--- | :--- | :--- |
-| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-arm64-v8a-release.apk)** |
-| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-armeabi-v7a-release.apk)** |
-| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.6.5/mma-1.6.5-universal-release.apk)** |
+| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-arm64-v8a-release.apk)** |
+| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-armeabi-v7a-release.apk)** |
+| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-universal-release.apk)** |
 | ✈️ **دریافت مستقیم از داخل تلگرام** | **فایل آماده در کانال** | دانلود مستقیم خودِ فایل APK از داخل تلگرام بدون نیاز به مرورگر | **[📢 باز کردن @official_mma](https://t.me/official_mma)** |
 
 *(برای مشاهدهٔ آرشیو تمام نسخه‌ها و فایل‌های آپدیت دلتا به بخش **[Releases](https://github.com/official-mma/official-mma.github.io/releases/latest)** سر بزنید.)*
 
 ---
 
-## 🧰 ویترین کامل ۷۷ برنامه و ابزار داخل اپ
+## 🧰 ویترین کامل ۸۲ برنامه و ابزار داخل اپ
 
 *(روی هر دسته بزنید تا فهرست کامل باز شود 👇)*
 
 <details open>
-<summary><b>🛡️ ۰. موتورهای تست‌شدهٔ ضد فیلترینگ شدید + ۵۶ سرور آفلاین — نسخهٔ ۱.۶.۵ (۳ موتور آماده)</b></summary>
+<summary><b>🛡️ ۰. موتورهای شرایط جنگی، شکاف نت ملی و ضد فیلترینگ شدید — نسخهٔ ۱.۷.۱ (۹ موتور آماده)</b></summary>
 <br />
 
 - **سپر ۹ پکتی XHTTP (`XHTTP Shield`)** برای رفع قفل شدن آپلود پس از ۱۰ پکت با چرخش خودکار `XMUX`، آی‌پی تمیز کلادفلر و تزریق بومی کلید `Zero-SNI ECH` · **`AmneziaWG 2.0`** با پکت فریب ۱۲۰۰ بایتی استاندارد `QUIC v1`، چرخش پورت UDP و ثبت‌نام استتاری خودکار WARP · **`Sudoku & PQ-REALITY`** با اثرانگشت Chrome 155، برش رکورد بزرگ هندشیک کوانتومی و ماسک آنتروپی پایین سودوکو — همراه با **۵۶ سرور از پیش تأییدشدهٔ داخلی (`harsh_seed.json`)** و مسابقهٔ موازی ۶ مسیره در اولین اجرا!
@@ -164,11 +164,11 @@
 
 ## 🇬🇧 English Overview
 
-**MMA VPN** is a comprehensive, 100% free, ad-free, censorship-circumvention toolkit for Android (`Android 7.0+`). Instead of installing dozens of separate single-protocol clients, MMA unifies **77+ VPN engines, anti-blackout DNS/cloud tunnels, Cloudflare transports, anti-DPI proxies, serverless cloud panels, and network diagnostics** into one cohesive experience.
+**MMA VPN** is a comprehensive, 100% free, ad-free, censorship-circumvention toolkit for Android (`Android 7.0+`). Instead of installing dozens of separate single-protocol clients, MMA unifies **82+ VPN engines, anti-blackout DNS/cloud tunnels, Cloudflare transports, anti-DPI proxies, serverless cloud panels, and network diagnostics** into one cohesive experience.
 
 | Category | Built-in Engines & Capabilities |
 | :--- | :--- |
-| **Heavy-Censorship Arsenal (`v1.6.5`)** | `XHTTP 9-Packet Shield` *(XMUX pre-10-pkt rotation + Zero-SNI ECH)* · `AmneziaWG 2.0` *(1200B RFC 9000 QUIC v1 CPS decoy + camouflaged WARP)* · `Sudoku & PQ-REALITY` *(Chrome 155 + oversized ClientHello slicing)* · **56 bundled HTTP 204-verified offline seed servers** |
+| **Heavy-Censorship Arsenal (`v1.7.1`)** | `XHTTP 9-Packet Shield` *(XMUX pre-10-pkt rotation + Zero-SNI ECH)* · `AmneziaWG 2.0` *(1200B RFC 9000 QUIC v1 CPS decoy + camouflaged WARP)* · `Sudoku & PQ-REALITY` *(Chrome 155 + oversized ClientHello slicing)* · **56 bundled HTTP 204-verified offline seed servers** |
 | **Zero-Setup Free Networks** | `Psiphon` · `Tor` (`Snowflake` / `obfs4` / `Meek` / Tor-over-WARP) · `Lantern 10` · `Geph` · `URnetwork` · `AmneziaWG` · `Proton VPN` · `Windscribe` · `FENIX` · `hide.me` *(1-tap zero-email auto account)* · `VPNBook` · `Touch VPN` · `Urban VPN` · `1ClickVPN` · `Opera VPN` · `VeePN` · `Hola` *(datacenter-only)* · `Kumo` |
 | **Cloudflare Edge Stack** | `MASQUE` (`HTTP/3 QUIC` & `HTTP/2 TCP` + TLS fragmentation + Chrome TLS fingerprint) · `WARP` · `WARP-on-WARP` · `WireGuard` · `FLUX` · Built-in clean-IP edge scanner |
 | **Next-Gen Anti-DPI Cores** | `Xray 26` (`VLESS` / `VMess` / `Trojan` / `Shadowsocks` with `Finalmask`, `Sudoku`, TLS record slicing & `ECH`) · `Hysteria 2` · `Outline` · `NPV` · `OpenVPN` · `ByeDPI` · Multi-hop `Chain VPN` |
