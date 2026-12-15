@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/mahdima7999/mma-releases/releases/latest">
+<a href="https://github.com/official-mma/official-mma.github.io/releases/latest">
   <img src="assets/mma-hero-banner.jpg" alt="MMA VPN — All-in-One Freedom Toolkit" width="100%" />
 </a>
 
@@ -15,24 +15,24 @@
   <a href="https://t.me/official_mma">
     <img src="https://img.shields.io/badge/Telegram-@official__mma-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Official Telegram Channel @official_mma" />
   </a>
-  <a href="https://github.com/mahdima7999/mma-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/mahdima7999/mma-releases?style=for-the-badge&label=Latest%20Version&color=E8B04B&logo=android&logoColor=black" alt="Latest Release" />
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/latest">
+    <img src="https://img.shields.io/github/v/release/official-mma/official-mma.github.io?style=for-the-badge&label=Latest%20Version&color=E8B04B&logo=android&logoColor=black" alt="Latest Release" />
   </a>
-  <a href="https://github.com/mahdima7999/mma-releases/releases">
-    <img src="https://img.shields.io/github/downloads/mahdima7999/mma-releases/total?style=for-the-badge&label=Downloads&color=22C55E" alt="Total Downloads" />
+  <a href="https://github.com/official-mma/official-mma.github.io/releases">
+    <img src="https://img.shields.io/github/downloads/official-mma/official-mma.github.io/total?style=for-the-badge&label=Downloads&color=22C55E" alt="Total Downloads" />
   </a>
   <img src="https://img.shields.io/badge/100%25%20Free-Zero%20Ads-10B981?style=for-the-badge" alt="100% Free & Zero Ads" />
   <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android 7.0+" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-arm64-v8a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-arm64-v8a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%8F%8E%20Direct%20APK-arm64--v8a%20(Recommended)-E8B04B?style=flat-square" alt="Download arm64-v8a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-armeabi-v7a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-armeabi-v7a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%93%9F%20Direct%20APK-armeabi--v7a%20(32--bit)-334155?style=flat-square" alt="Download armeabi-v7a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-universal-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-universal-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%A7%A9%20Direct%20APK-Universal%20(All%20Phones)-334155?style=flat-square" alt="Download Universal APK" />
   </a>
 </p>
@@ -63,15 +63,19 @@
 
 ---
 
+## 📦 نسخهٔ ۱.۷.۲
+
+همگام‌سازی IP و کشور خروجی، مسیرهای اتصال و منابع آرگو بازبینی شده‌اند. پچ هوشمند برای ارتقا از فایل مشابه نسخهٔ ۱.۷.۱ در دسترس است. تست واحد و تأیید امضای APK موفق بوده، اما APK نهایی ARM و نمایش Geph هنوز روی گوشی واقعی آزمون نشده‌اند و سرعت اتصال تضمین نمی‌شود.
+
 ## 📥 راهنمای دانلود برای هر مدل گوشی
 
 کافی است بر اساس مدل گوشی خودتان یکی از فایل‌های زیر را دانلود و نصب کنید:
 
 | مدل گوشی شما | نسخهٔ مناسب | چرا این نسخه؟ | دانلود مستقیم |
 | :--- | :--- | :--- | :--- |
-| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-arm64-v8a-release.apk)** |
-| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-armeabi-v7a-release.apk)** |
-| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.1/mma-1.7.1-universal-release.apk)** |
+| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-arm64-v8a-release.apk)** |
+| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-armeabi-v7a-release.apk)** |
+| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.2/mma-1.7.2-universal-release.apk)** |
 | ✈️ **دریافت مستقیم از داخل تلگرام** | **فایل آماده در کانال** | دانلود مستقیم خودِ فایل APK از داخل تلگرام بدون نیاز به مرورگر | **[📢 باز کردن @official_mma](https://t.me/official_mma)** |
 
 *(برای مشاهدهٔ آرشیو تمام نسخه‌ها و فایل‌های آپدیت دلتا به بخش **[Releases](https://github.com/official-mma/official-mma.github.io/releases/latest)** سر بزنید.)*
@@ -189,7 +193,7 @@
   <img src="https://img.shields.io/badge/Telegram%20Channel-@official__mma-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Join @official_mma" />
 </a>
 &nbsp;
-<a href="https://github.com/mahdima7999/mma-releases/releases/latest">
+<a href="https://github.com/official-mma/official-mma.github.io/releases/latest">
   <img src="https://img.shields.io/badge/Download%20Latest%20Release-GitHub-E8B04B?style=for-the-badge&logo=github&logoColor=black" alt="Latest Release" />
 </a>
 
