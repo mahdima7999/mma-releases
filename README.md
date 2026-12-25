@@ -26,13 +26,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-arm64-v8a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-arm64-v8a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%8F%8E%20Direct%20APK-arm64--v8a%20(Recommended)-E8B04B?style=flat-square" alt="Download arm64-v8a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-armeabi-v7a-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-armeabi-v7a-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%93%9F%20Direct%20APK-armeabi--v7a%20(32--bit)-334155?style=flat-square" alt="Download armeabi-v7a APK" />
   </a>
-  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-universal-release.apk">
+  <a href="https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-universal-release.apk">
     <img src="https://img.shields.io/badge/%F0%9F%A7%A9%20Direct%20APK-Universal%20(All%20Phones)-334155?style=flat-square" alt="Download Universal APK" />
   </a>
 </p>
@@ -58,14 +58,14 @@
 | 🛡️ **بدون تبلیغ و بدون سرور واسطه** | ۱۰۰٪ رایگان، بدون اشتراک VIP، بدون تبلیغ و بدون عبور کلیدهای شخصی شما از هیچ سرور واسطه‌ای. |
 
 > 📢 **کانال رسمی تلگرام (`@official_mma`):**  
-> خودِ فایل‌های نصبی (مخصوص کسانی که باز کردن گیت‌هاب برایشان سخت است)، پروکسی‌های تازه، کانفیگ‌های تست‌شده و قلق‌های روزهای اختلال را در کانال رسمی دنبال کنید:  
+> لینک فایل‌های نصبی، پروکسی‌های تازه، کانفیگ‌های تست‌شده و قلق‌های روزهای اختلال را در کانال رسمی دنبال کنید:  
 > 👉 **[عضویت در کانال رسمی تلگرام — t.me/official_mma](https://t.me/official_mma)**
 
 ---
 
-## 📦 نسخهٔ ۱.۷.۴
+## 📦 نسخهٔ ۱.۷.۵
 
-روش اتصال آرگو به روش نسخهٔ ۱.۶.۰ بازگشته است. انتخاب دستی، کپی کانفیگ و بررسی دلخواه همچنان در دسترس‌اند. برای نسخهٔ ۱.۷.۳ به‌روزرسانی کم‌حجم ارائه شده است. عملکرد این نسخه روی گوشی واقعی بررسی نشده و ممکن است در شبکه‌های مختلف متفاوت باشد.
+طرح‌های تازه، راهنمای نجات آفلاین، عیب‌یاب اینترنت و امکان افزودن پروکسی‌های SOCKS5 و HTTP سازگار اضافه شده‌اند. پروکسی MTProto معمولی به VPN عمومی تبدیل نمی‌شود. برای فایل متناظر نسخهٔ ۱.۷.۴ آپدیت کم‌حجم ارائه شده است. این نسخه روی گوشی واقعی آزمایش نشده و نتیجه به شبکه و دستگاه بستگی دارد.
 
 ## 📥 راهنمای دانلود برای هر مدل گوشی
 
@@ -73,10 +73,10 @@
 
 | مدل گوشی شما | نسخهٔ مناسب | چرا این نسخه؟ | دانلود مستقیم |
 | :--- | :--- | :--- | :--- |
-| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-arm64-v8a-release.apk)** |
-| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-armeabi-v7a-release.apk)** |
-| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ تضمینی روی **۱۰۰٪ گوشی‌ها و تبلت‌های اندرویدی** نصب می‌شود | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.4/mma-1.7.4-universal-release.apk)** |
-| ✈️ **دریافت مستقیم از داخل تلگرام** | **فایل آماده در کانال** | دانلود مستقیم خودِ فایل APK از داخل تلگرام بدون نیاز به مرورگر | **[📢 باز کردن @official_mma](https://t.me/official_mma)** |
+| 🏎️ **گوشی‌های قوی، جدید و میان‌رده**<br>*(پیشنهادی برای ۹۵٪ گوشی‌ها)* | **`arm64-v8a`**<br>*(۶۴ بیتی)* | مناسب تمام گوشی‌های ۵–۶ سال اخیر (سامسونگ سری S و A، شیائومی، پوکو، ردمی نوت، آنر، موتورولا، پیکسل و...) — سبک‌تر و سریع‌تر | **[📥 دانلود مستقیم arm64](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-arm64-v8a-release.apk)** |
+| 📟 **گوشی‌های قدیمی‌تر و اقتصادی** | **`armeabi-v7a`**<br>*(۳۲ بیتی)* | مخصوص گوشی‌های قدیمی‌تر ۳۲ بیتی (اگر نسخهٔ بالا روی گوشی نصب نشد، این فایل دقیقاً مخصوص پردازندهٔ شماست) | **[📥 دانلود مستقیم v7a](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-armeabi-v7a-release.apk)** |
+| 🧩 **مدل گوشی را نمی‌دانید؟** | **`universal`**<br>*(همه‌کاره)* | شامل هر دو موتور ۳۲ و ۶۴ بیتی یک‌جا؛ شامل نسخه‌های ۳۲ و ۶۴ بیتی است؛ نصب به سازگاری گوشی بستگی دارد | **[📦 دانلود مستقیم Universal](https://github.com/official-mma/official-mma.github.io/releases/download/v1.7.5/mma-1.7.5-universal-release.apk)** |
+| ✈️ **دریافت مستقیم از داخل تلگرام** | **لینک دانلود در کانال** | پیوند فایل‌های APK در کانال رسمی | **[📢 باز کردن @official_mma](https://t.me/official_mma)** |
 
 *(برای مشاهدهٔ آرشیو تمام نسخه‌ها و فایل‌های آپدیت دلتا به بخش **[Releases](https://github.com/official-mma/official-mma.github.io/releases/latest)** سر بزنید.)*
 
